@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-eco-green-50: #f0fdf4;
+  --color-eco-green-100: #dcfce7;
+  --color-eco-green-200: #bbf7d0;
+  --color-eco-green-300: #86efac;
+  --color-eco-green-400: #4ade80;
+  --color-eco-green-500: #22c55e;
+  --color-eco-green-600: #16a34a;
+  --color-eco-green-700: #15803d;
+  --color-eco-green-800: #166534;
+  --color-eco-green-900: #14532d;
+  --color-eco-green-950: #052e16;
+
+  --color-earth-50: #fdf8f6;
+  --color-earth-100: #f2e8e5;
+  --color-earth-200: #eaddd7;
+  --color-earth-300: #e0cec7;
+  --color-earth-400: #d2bab0;
+  --color-earth-500: #a18072;
+  --color-earth-600: #8a6a5c;
+  --color-earth-700: #725548;
+  --color-earth-800: #5e4539;
+  --color-earth-900: #4e3b32;
+  --color-earth-950: #2a1e19;
+
+  /* Custom Fonts */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+/* 
+  @layer base replacement: 
+  In v4, we can often just target the element directly, 
+  but @layer base is still supported or we can just use CSS.
+*/
+@layer base {
+  body {
+    @apply bg-earth-50 text-gray-800;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  /* Visible focus for keyboard users - do not remove */
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-none ring-2 ring-eco-green-500 ring-offset-2;
+  }
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 hover:scale-[1.02];
+  }
+
+  .card-glow {
+    @apply relative overflow-hidden;
+  }
+
+  .card-glow::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-br from-eco-green-400/0 via-eco-green-400/0 to-eco-green-400/10 opacity-0 transition-opacity duration-500;
+  }
+
+  .card-glow:hover::before {
+    @apply opacity-100;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-eco-green-600 to-eco-green-700 hover:from-eco-green-700 hover:to-eco-green-800 text-white font-semibold px-8 py-3.5 rounded-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-eco-green-500 focus:ring-offset-2 focus-visible:ring-2 focus-visible:ring-eco-green-500 focus-visible:ring-offset-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply bg-white border-2 border-eco-green-600 text-eco-green-700 hover:bg-eco-green-50 hover:border-eco-green-700 font-semibold px-8 py-3.5 rounded-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-eco-green-500 focus:ring-offset-2 focus-visible:ring-2 focus-visible:ring-eco-green-500 focus-visible:ring-offset-2 shadow-md hover:shadow-lg transform hover:-translate-y-0.5;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-eco-green-500 focus:border-eco-green-500 transition-all duration-300 bg-white hover:border-gray-300;
+  }
+
+  .input-error {
+    @apply border-red-400 focus:ring-red-500 focus:border-red-500 bg-red-50;
+  }
+
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-eco-green-600 to-eco-green-800 bg-clip-text text-transparent;
+  }
+
+  .shimmer {
+    @apply relative overflow-hidden;
+  }
+
+  .shimmer::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent;
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .scale-in {
+    animation: scaleIn 0.4s ease-out;
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}

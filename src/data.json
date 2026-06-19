@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Heirloom Tomato Seeds",
+    "category": "Seeds",
+    "description": "Grow your own juicy, flavorful heirloom tomatoes. Perfect for salads and sauces. These seeds are certified organic and non-GMO.",
+    "price": 4.99,
+    "image": "/images/tomatoseeds.webp"
+  },
+  {
+    "id": 2,
+    "name": "Urban Composting Kit",
+    "category": "Equipment",
+    "description": "Turn your kitchen scraps into nutrient-rich soil. This compact bin is odorless and fits perfectly under your sink.",
+    "price": 29.99,
+    "image": "/images/composingbucket.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Balcony Gardening Workshop",
+    "category": "Workshops",
+    "description": "Learn how to maximize your small space. This weekend workshop covers vertical gardening, container selection, and plant care.",
+    "price": 45.00,
+    "image": "/images/Bacanygardeningworkshop.webp",
+    "spotsLeft": 8
+  },
+  {
+    "id": 4,
+    "name": "Premium Potting Soil Mix",
+    "category": "Soil",
+    "description": "A balanced blend of organic matter, perlite, and peat moss. Ensures proper drainage and aeration for all your potted plants.",
+    "price": 12.50,
+    "image": "/images/best-soil.webp"
+  },
+  {
+    "id": 5,
+    "name": "Self-Watering Planter",
+    "category": "Equipment",
+    "description": "Forget to water your plants? This planter has a built-in reservoir that keeps your plants hydrated for up to two weeks.",
+    "price": 19.95,
+    "image": "/images/Selfwateringplants.avif"
+  },
+  {
+    "id": 7,
+    "name": "Community Composting Basics",
+    "category": "Workshops",
+    "description": "Join us for a deep dive into composting techniques suitable for urban living. Learn the science behind turning waste into gold.",
+    "price": 35.00,
+    "image": "/images/workshop2.jpg",
+    "spotsLeft": 3
+  },
+  {
+    "id": 8,
+    "name": "Seasonal Planting Guide",
+    "category": "Workshops",
+    "description": "Understand what to plant and when. This seasonal guide workshop will help you plan a year-round harvest from your garden.",
+    "price": 40.00,
+    "image": "/images/workshop3.webp",
+    "spotsLeft": 12
+  },
+  {
+    "id": 9,
+    "name": "Community Shramadana Campaign",
+    "category": "Events",
+    "description": "Join hands with neighbors to clean up and beautify our shared green spaces. Lunch and refreshments provided.",
+    "price": 0,
+    "image": "/images/shramadana_campaign_6.png",
+    "spotsLeft": 25
+  },
+  {
+    "id": 10,
+    "name": "Environmental Awareness Drive",
+    "category": "Events",
+    "description": "An educational session on how we can reduce our carbon footprint and promote sustainability in our daily lives.",
+    "price": 0,
+    "image": "/images/promoteenvironmentaw.jpeg",
+    "spotsLeft": 40
+  },
+  {
+    "id": 11,
+    "name": "Upcycling Art Fair",
+    "category": "Events",
+    "description": "A creative fair showcasing art and functional items made from recycled materials. Bring your own items to trade!",
+    "price": 5.00,
+    "image": "/images/upcycle.jpeg",
+    "spotsLeft": 15
+  },
+  {
+    "id": 12,
+    "name": "Eco-Friendly Cups",
+    "category": "Equipment",
+    "description": "Sustainable and reusable cups made from eco-friendly materials. Perfect for your garden-to-table lifestyle.",
+    "price": 14.99,
+    "image": "/images/ecofrdcups.webp"
+  },
+  {
+    "id": 13,
+    "name": "Fresh Tomatoes",
+    "category": "Produce",
+    "description": "Locally grown, vine-ripened tomatoes perfect for salads and sauces.",
+    "price": 4.99,
+    "image": "/images/tomatoes.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "Rainbow Carrots",
+    "category": "Produce",
+    "description": "A colorful mix of orange, purple, and yellow carrots from urban gardens.",
+    "price": 3.99,
+    "image": "/images/carrot2.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Baby Spinach",
+    "category": "Produce",
+    "description": "Tender, leafy spinach leaves harvested this morning.",
+    "price": 2.99,
+    "image": "/images/babyspinach.jpeg"
+  },
+  {
+    "id": 16,
+    "name": "Crisp Cucumbers",
+    "category": "Produce",
+    "description": "Crunchy cucumbers ideal for pickling or snacking.",
+    "price": 1.99,
+    "image": "/images/cucumber.jpeg"
+  },
+  {
+    "id": 17,
+    "name": "Strawberry Punnets",
+    "category": "Produce",
+    "description": "Sweet, sun-ripened strawberries grown in raised beds.",
+    "price": 5.49,
+    "image": "/images/strawberry2.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Urban Orchard Apples",
+    "category": "Produce",
+    "description": "Crisp apples harvested from community orchard trees.",
+    "price": 3.49,
+    "image": "/images/apples.webp"
+  },
+  {
+    "id": 19,
+    "name": "Backyard Blueberries",
+    "category": "Produce",
+    "description": "Hand-picked blueberries with intense flavor.",
+    "price": 6.99,
+    "image": "/images/blueb.jpeg"
+  },
+  {
+    "id": 20,
+    "name": "Citrus Medley",
+    "category": "Produce",
+    "description": "Assorted oranges, lemons, and limes for juicing and cooking.",
+    "price": 7.99,
+    "image": "/images/citrusmedley.avif"
+  },
+  {
+    "id": 21,
+    "name": "Organic Basil",
+    "category": "Produce",
+    "description": "Fragrant organic basil, perfect for pesto and pizza.",
+    "price": 3.50,
+    "image": "/images/herbgardening.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Brinjal Seeds",
+    "category": "Seeds",
+    "description": "Quality brinjal (eggplant) seeds for growing your own aubergines. Easy to grow and perfect for curries and grilling.",
+    "price": 3.99,
+    "image": "/images/brinjolseeds.webp"
+  }
+]
