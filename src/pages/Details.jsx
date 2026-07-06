@@ -177,16 +177,14 @@ function Details() {
 
             <article className="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row border border-gray-100 fade-in">
                 {/* Image Section */}
-                <div className="md:w-1/2 h-96 md:h-auto relative overflow-hidden" role="img" aria-label={`Image of ${t('product_' + product.id + '_name', { defaultValue: product.name })}`}>
-                    <div className="absolute inset-0 bg-gradient-to-br from-eco-green-50/50 to-transparent z-10"></div>
+                <div className="md:w-1/2 h-96 md:h-auto relative overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center" role="img" aria-label={`Image of ${t('product_' + product.id + '_name', { defaultValue: product.name })}`}>
                     <ProductCardImage
                         item={product}
-                        className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                        className="w-full h-full object-contain p-4 transition-transform duration-500 hover:scale-105"
                     />
-                    <div className="absolute top-6 left-6 glass-effect px-5 py-2.5 rounded-full text-sm font-bold text-eco-green-800 shadow-lg backdrop-blur-md border border-white/30">
+                    <div className="absolute top-6 left-6 glass-effect px-5 py-2.5 rounded-full text-sm font-bold text-eco-green-800 shadow-lg backdrop-blur-md border border-white/30 z-10">
                         {product.category}
                     </div>
-                    <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black/20 to-transparent"></div>
                 </div>
 
                 {/* Info Section */}
